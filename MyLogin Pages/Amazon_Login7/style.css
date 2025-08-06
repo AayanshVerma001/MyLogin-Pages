@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #1492ff, #0085ff);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 90%;
+  max-width: 1000px;
+  background-color: transparent;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.left {
+  flex: 1;
+  background-color: transparent;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 300px;
+}
+
+.prime-logo {
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+}
+
+.subtitle {
+  font-size: 24px;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.reset-btn {
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.right {
+  flex: 1;
+  background-color: white;
+  padding: 40px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 300px;
+  border-radius: 20px;
+}
+
+.form-box {
+  width: 100%;
+  max-width: 350px;
+}
+
+.amazon-logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.info-text {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input {
+  padding: 10px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.note {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.submit-btn {
+  background-color: #ffd814;
+  color: #111;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #f7ca00;
+}

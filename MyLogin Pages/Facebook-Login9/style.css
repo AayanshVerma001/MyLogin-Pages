@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  padding: 0 20px;
+}
+
+.left-section h1 {
+  color: #1877f2;
+  font-size: 4rem;
+  margin-bottom: 10px;
+}
+
+.left-section p {
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+.right-section {
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 360px;
+  text-align: center;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  font-size: 1rem;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-form .forgot {
+  display: block;
+  margin: 12px 0;
+  color: #1877f2;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+hr {
+  margin: 20px 0;
+}
+
+.create-btn {
+  background-color: #42b72a;
+}
+
+.create-page {
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+.create-page a {
+  font-weight: bold;
+  text-decoration: none;
+  color: #000;
+}

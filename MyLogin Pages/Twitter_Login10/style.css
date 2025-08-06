@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 0 20px;
+}
+
+.left-section img {
+  width: 300px;
+  height: auto;
+}
+
+.right-section {
+  max-width: 400px;
+  margin-left: 40px;
+}
+
+.right-section h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0f1419;
+}
+
+.right-section h2 {
+  font-size: 1.5rem;
+  margin: 10px 0 30px;
+  color: #0f1419;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1da1f2;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-form button:hover {
+  background-color: #0d8ddb;
+}
+
+.forgot {
+  display: block;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #1da1f2;
+  text-decoration: none;
+  text-align: center;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+.signup a {
+  color: #1da1f2;
+  text-decoration: none;
+  font-weight: bold;
+}

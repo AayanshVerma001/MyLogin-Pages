@@ -1,0 +1,56 @@
+<!-- Aayansh Verma -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zomato Style Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="logo">zomato</h1>
+    <p class="tagline">Login or Signup with Zomato</p>
+
+    <div class="buttons">
+      <button onclick="showForm('login')">Login</button>
+      <button onclick="showForm('signup')">Signup</button>
+    </div>
+
+    <!-- Login Form -->
+    <div class="form-popup" id="loginForm">
+      <h2>Login</h2>
+      <input type="text" placeholder="Email or Phone" />
+      <input type="password" placeholder="Password" />
+      <button>Submit</button>
+      <span class="close" onclick="closeForm()">✖</span>
+    </div>
+
+    <!-- Signup Form -->
+    <div class="form-popup" id="signupForm">
+      <h2>Signup</h2>
+      <input type="text" placeholder="Full Name" />
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Create Password" />
+      <button>Register</button>
+      <span class="close" onclick="closeForm()">✖</span>
+    </div>
+  </div>
+<!--Er.Aayansh Verma -->
+  <script>
+    
+    function showForm(type) {
+      document.getElementById("loginForm").style.display = "none";
+      document.getElementById("signupForm").style.display = "none";
+      document.getElementById(type + "Form").style.display = "block";
+    }
+
+    function closeForm() {
+      document.getElementById("loginForm").style.display = "none";
+      document.getElementById("signupForm").style.display = "none";
+    }
+  </script>
+</body>
+</html>
